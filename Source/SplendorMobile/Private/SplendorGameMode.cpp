@@ -128,7 +128,7 @@ FDevelopmentCard ASplendorGameMode::DrawCard(const int32 Tier)
         return FDevelopmentCard();
     }
 
-    return Decks[Tier - 1].Pop(false);
+    return Decks[Tier - 1].Pop(EAllowShrinking::No);
 }
 
 int32 ASplendorGameMode::GetSelectedGemCount(const int32 Color) const

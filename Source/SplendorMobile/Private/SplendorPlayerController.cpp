@@ -99,8 +99,8 @@ void ASplendorPlayerController::HandleScreenPress(const FVector2D& Position)
         }
     }
 
-    const FPlayerBoard& Player = GameMode->GetPlayerBoard();
-    for (int32 Slot = 0; Slot < Player.Reserved.Num() && Slot < 3; ++Slot)
+    const FPlayerBoard& PlayerBoard = GameMode->GetPlayerBoard();
+    for (int32 Slot = 0; Slot < PlayerBoard.Reserved.Num() && Slot < 3; ++Slot)
     {
         if (Layout.ReservedCard(Slot).Contains(Position))
         {
