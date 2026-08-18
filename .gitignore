@@ -1,0 +1,14 @@
+# Unreal Engine generated output
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# IDE files
+.vs/
+.idea/
+*.sln
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.sdf
